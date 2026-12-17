@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">चलचित्र चालक</string>
+    <string name="no_videos_found">No videos found on this device</string>
+    <string name="grant_permission">Grant media access to see your videos</string>
+    <string name="grant">Grant access</string>
+    <string name="back">Back</string>
+    <string name="subtitles">Subtitles</string>
+    <string name="audio_track">Audio track</string>
+    <string name="speed_2x">2x</string>
+    <string name="off">Off (no subtitles)</string>
+    <string name="select_subtitle_track">Subtitles</string>
+    <string name="select_audio_track">Audio track</string>
+    <string name="next_video">Next video</string>
+    <string name="previous_video">Previous video</string>
+    <string name="repeat_mode">Repeat mode</string>
+    <string name="repeat_off">Play once, then stop</string>
+    <string name="repeat_all">Repeat: sequence (play list in order, loop)</string>
+    <string name="repeat_one">Repeat: loop this video</string>
+    <string name="video_fit">Video fit</string>
+    <string name="rotate_screen">Rotate screen</string>
+    <string name="pip_play">Play</string>
+    <string name="pip_pause">Pause</string>
+    <string name="pip_next">Next</string>
+    <string name="pip_audio_only">Audio only</string>
+    <string name="pip_switch_to_video">Switch to video</string>
+    <string name="download_from_youtube">Download from YouTube</string>
+    <string name="paste_youtube_link">Paste a YouTube link</string>
+    <string name="fetching_video_info">Fetching video info…</string>
+    <string name="choose_quality">Choose quality</string>
+    <string name="download_started">Download started — check your notifications</string>
+    <string name="not_a_youtube_link">That doesn\'t look like a YouTube link</string>
+    <string name="extraction_failed">Couldn\'t read that video: %1$s</string>
+    <string name="downloading_and_merging">Downloading video + audio and merging…</string>
+    <string name="paste_from_clipboard">Paste from clipboard</string>
+</resources>
